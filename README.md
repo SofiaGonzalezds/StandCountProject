@@ -9,7 +9,7 @@ The goal was to reduce the time, cost, and subjectivity involved in manual plant
 - **dataset_split_yolov5.ipynb**: Notebook used to split and organize the dataset into training, validation, and testing sets.
 
 - **yolov5_preprocessing.ipynb**: Notebook used for image preprocessing, data validation, and preparation before model training.
-
+- **model_testing.ipynb**: Notebook used to train and test different YOLOv5 model configurations, including hyperparameter tuning, data augmentation, detection thresholds, and performance comparison.
 - **final_report.pdf**: Full project report describing the problem, methodology, model development, results, and business impact.
 
 - **final_presentation.pdf**: Presentation summarizing the main findings, results, and conclusions of the project.
